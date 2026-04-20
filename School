@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog scolaire MJ</title>
+
+<style>
+:root{
+  --blue:#0b3d91;
+  --light:#f4f7fb;
+  --card:#ffffff;
+  --accent:#2d8cff;
+}
+
+body{
+  margin:0;
+  font-family:system-ui, Arial;
+  background:var(--light);
+  color:#222;
+}
+
+header{
+  background:linear-gradient(135deg,#0b3d91,#2d8cff);
+  color:white;
+  padding:40px 20px;
+  text-align:center;
+}
+
+header h1{margin:0;font-size:28px;}
+header p{opacity:.9}
+
+nav{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  background:#fff;
+  padding:12px;
+  box-shadow:0 2px 6px rgba(0,0,0,.1);
+  position:sticky; top:0;
+}
+
+nav a{
+  text-decoration:none;
+  color:#0b3d91;
+  font-weight:600;
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:12px;
+  padding:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,.05);
+  transition:.2s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.tag{
+  font-size:12px;
+  background:#e6f0ff;
+  color:#0b3d91;
+  padding:4px 8px;
+  border-radius:6px;
+  display:inline-block;
+  margin-bottom:10px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111;
+  color:white;
+  margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>📚 Blog scolaire MJ</h1>
+  <p>Révisions intelligentes • Cours • Conseils</p>
+</header>
+
+<nav>
+  <a href="#">Accueil</a>
+  <a href="#">Maths</a>
+  <a href="#">SVT</a>
+  <a href="#">Histoire</a>
+  <a href="#">Conseils</a>
+</nav>
+
+<div class="container">
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="tag">SVT</div>
+      <h3>Espacement des naissances</h3>
+      <p>Méthodes naturelles et modernes + importance.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">Chimie</div>
+      <h3>Oxydo-réduction</h3>
+      <p>Transfert d’électrons et couples redox.</p>
+    </div>
+
+    <div class="card">
+      <div class="tag">Méthode</div>
+      <h3>Réussir ses contrôles</h3>
+      <p>Organisation, répétition, stratégie.</p>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+© 2026 - MJ | Objectif Canada 🇨🇦
+</footer>
+
+</body>
+</html>
